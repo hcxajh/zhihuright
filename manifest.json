@@ -1,0 +1,16 @@
+{
+  "name": "干净知乎",
+  "version": "0.1",
+  "description": "隐藏知乎右侧栏和特定图片，优化阅读体验",
+  "manifest_version": 3,
+  "icons": {
+    "128": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.zhihu.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
